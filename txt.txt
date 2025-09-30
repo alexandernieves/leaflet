@@ -1,0 +1,23 @@
+mkdir leaflet-demo
+cd leaflet-demo
+
+
+npm init -y
+
+
+sudo npm install --force react react-dom leaflet react-leaflet leaflet.awesome-markers leaflet.markercluster styled-components
+
+sudo npm install --force --save-dev vite @vitejs/plugin-react
+
+mkdir -p src/components src/utils public
+
+
+
+cat > vite.config.js << 'EOF'
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
+
+export default defineConfig({
+  plugins: [react()],
+});
+EOF 
